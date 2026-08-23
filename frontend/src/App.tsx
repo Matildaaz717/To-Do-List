@@ -46,6 +46,9 @@ export default function App() {
 
   return (
     <div className="container">
+      <div className="instance-badge">
+        {window.APP_LABEL ?? "app"} · credencial: {window.APP_INSTANCE_ID ?? "???"}
+      </div>
       <h1>Todo List</h1>
 
       <form onSubmit={handleSubmit} className="form">
